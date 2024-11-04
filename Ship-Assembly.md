@@ -22,3 +22,7 @@ createNewShipWithBlocks(...)
 ```
 
 This method creates a new Ship centered at the center position provided, then all the collected blocks are transferred to the new Shipyard claim of that Ship. It will also return the new `ServerShip` to be further manipulated if you wish.
+
+---
+
+If you wish to write your own method for assembly, I'd suggest looking into `ShipAssemblyKt` and see what VS developers did for their assembly method.
